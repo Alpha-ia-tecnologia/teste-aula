@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Contato</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <h1>Fale Conosco</h1>
+  <p>Preencha o formulário abaixo. Todos os campos com * são obrigatórios.</p>
+
+  <!-- O <form> agrupa todos os campos. Ao clicar em Enviar, ele tenta enviar tudo junto. -->
+  <form>
+
+    <!-- Campo 1: NOME (obrigatório, mínimo 3 letras) -->
+    <!-- O 'for' do label aponta para o 'id' do input. Assim, clicar no rótulo já foca o campo. -->
+    <label for="nome">Nome *</label>
+    <input
+      type="text"
+      id="nome"
+      name="nome"
+      placeholder="Maria Silva"
+      minlength="3"
+      required
+      autocomplete="name">
+
+    <!-- Campo 2: E-MAIL (obrigatório, com validação de formato) -->
+    <!-- type="email" faz o navegador verificar se tem @ e domínio sozinho. -->
+    <label for="email">E-mail *</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="voce@email.com"
+      required
+      autocomplete="email">
+
+    <!-- Campo 3: TELEFONE (opcional - sem required) -->
+    <!-- type="tel" abre o teclado numérico no celular. -->
+    <label for="telefone">Telefone</label>
+    <input
+      type="tel"
+      id="telefone"
+      name="telefone"
+      placeholder="(11) 99999-9999"
+      autocomplete="tel">
+
+    <!-- Campo 4: MENSAGEM (obrigatório, textarea para texto longo) -->
+    <!-- textarea é uma caixa de texto maior, com várias linhas. -->
+    <label for="mensagem">Mensagem *</label>
+    <textarea
+      id="mensagem"
+      name="mensagem"
+      placeholder="Escreva aqui sua mensagem..."
+      rows="5"
+      required></textarea>
+
+    <!-- Botão de envio. type="submit" envia o formulário. -->
+    <button type="submit">Enviar</button>
+
+  </form>
+
+</body>
+</html>
